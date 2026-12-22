@@ -94,5 +94,4 @@ The API tests use simulated Gemini responses and check that the local fallback a
 
 Vercel detects the app’s Next.js build. `package.json` pins Node.js 22.x and `.vercelignore` excludes local environment files and generated output.
 
-Interface inspiration from [Raksha Chahar’s portfolio](https://github.com/rakshachahar/raksha-portfolio). BeastVJ OS uses its own branding, wallpaper, content, and implementation.
 
